@@ -1,7 +1,10 @@
 report 50001 "Ocupación y Producción x TTOO"
 {
+    Caption = 'Ocupación y Producción x TTOO THB';
     DefaultLayout = RDLC;
     RDLCLayout = './src/report/RDLC/OcupacionyProduccionxTTOO.rdlc';
+    ApplicationArea = All;
+    UsageCategory = ReportsAndAnalysis;
 
     dataset
     {

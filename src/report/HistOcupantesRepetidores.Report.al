@@ -1,7 +1,10 @@
 report 50006 "Hist. Ocupantes Repetidores"
 {
+    Caption = 'Hist. Ocupantes Repetidores THB';
     DefaultLayout = RDLC;
     RDLCLayout = './src/report/RDLC/HistOcupantesRepetidores.rdlc';
+    ApplicationArea = All;
+    UsageCategory = ReportsAndAnalysis;
 
     dataset
     {

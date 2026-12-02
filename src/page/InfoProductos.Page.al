@@ -1,8 +1,12 @@
 page 50001 "Info Productos"
 {
+
+    Caption = 'Info Productos THB';
     Editable = true;
     PageType = List;
     SourceTable = Item;
+    ApplicationArea = All;
+    UsageCategory = Lists;
 
     layout
     {

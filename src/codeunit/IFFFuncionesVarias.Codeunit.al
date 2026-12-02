@@ -351,6 +351,20 @@ codeunit 50001 "IFF Funciones Varias"
         MESSAGE('Se han replicado un total de %1 cobros.', wCount);
     end;
 
+    procedure fHab() wTotHabHotel: Integer
+    var
+        rTipHab: Record 7000115;
+    begin
+        rUsr.GET(USERID);
+        rTipHab.SETRANGE(rTipHab.Hotel, rUsr."Hotel de trabajo");
+        rTipHab.SETRANGE(rTipHab.Real, TRUE);
+        IF rTipHab.FIND('-') THEN BEGIN
+            REPEAT
+                wTotHabHotel := rTipHab.Cantidad + wTotHabHotel;
+            UNTIL rTipHab.NEXT = 0;
+        END;
+    end;
+
     procedure fHabCamas() wTotCamHotel: Integer
     var
         rTipHab: Record 7000115;

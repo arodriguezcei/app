@@ -2,7 +2,7 @@
   "id": "8f79fe30-d4c6-4296-8137-2b29102c9e3d",
   "name": ">THB-BC-PER",
   "publisher": "CEI Europe",
-  "version": "26.0.0.1",
+  "version": "26.0.0.5",
   "brief": "Personalizaciones THB",
   "description": "Personalizaciones THB",
   "privacyStatement": "https://www.ceieu.com/",
@@ -48,5 +48,6 @@
   "contextSensitiveHelpUrl": "https://www.ceieu.com/contacto/",
   "runtime":"15.2",
   "target": "Cloud",
+  "resourceFolders": ["Resources"],
   "features": ["TranslationFile"]
 }

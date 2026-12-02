@@ -718,10 +718,75 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page EE Estancias x Régimen v1 - Control Variación_1 - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 373841340" size-unit="char" translate="yes" xml:space="preserve">
+          <source>La capacidad de habitaciones debe ser mayor que cero para calcular la ocupación.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType InvalidCapacityErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 484950797" size-unit="char" translate="yes" xml:space="preserve">
+          <source>La fecha del informe y las fechas de apertura deben estar informadas y no pueden ser posteriores al período correspondiente.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType InvalidDatesErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 1002112122" size-unit="char" translate="yes" xml:space="preserve">
+          <source>La plantilla del estadístico requiere %1 grupos de centros y %2 regímenes.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType TemplateCountErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 2067408385" size-unit="char" translate="yes" xml:space="preserve">
+          <source>La plantilla del estadístico requiere %1 en la fila %2; se ha encontrado %3.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType TemplateLayoutErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculando Estancias</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>TOTAL</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>-1A</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Calculando Ocupación</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Page 2810837597 - Control 957727765 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prec. Medio Ant</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page EE Producción x Grupos v1 - Control Prec. Medio Ant - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3210542651 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estadístico comparativo THB</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Excel exportacion - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3210542651 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Estadístico.xls</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Excel exportacion - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Page 3716778235 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Info Productos THB</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Info Productos - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 541811486 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Registros huérfanos a purgar</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Preview Purga Precios - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3811167376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Hist. Ocupantes Repetidores THB</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Hist. Ocupantes Repetidores - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3811167376 - Control 4268452583 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Fecha Final</source>
@@ -757,6 +822,16 @@
           <source>Fecha Final</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Listado de IRPF - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 1458467546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ocupación y Producción x TTOO THB</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Ocupación y Producción x TTOO - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 2679843050 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ocupantes por Nacionalidad THB</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Ocupantes por Nacionalidad THB - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 1698370939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>BiOnTrend Export</source>

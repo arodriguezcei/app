@@ -1,8 +1,10 @@
 report 50003 "Ocupantes por Nacionalidad THB"
 {
+    Caption = 'Ocupantes por Nacionalidad THB';
     DefaultLayout = RDLC;
     RDLCLayout = './src/report/RDLC/OcupantesporNacionalidadTHB.rdlc';
-
+    ApplicationArea = All;
+    UsageCategory = ReportsAndAnalysis;
     dataset
     {
         dataitem("Country/Region"; 9)
