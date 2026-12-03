@@ -1,13 +1,5 @@
-codeunit 50001 "IFF Funciones Varias"
+codeunit 50001 "THB Funciones Varias"
 {
-    // 20/01/10 IFF Creacion de objeto
-    // 20/01/10 IFF Anadida funcion focupantes para marcar los ocupantes como repetidores.
-    // 20/01/10 IFF Anadida funcion fRepetidores, se llama desde el campo DNI de la tabla ocupantes.
-    // 20/01/10 IFF Anadida funcion fRepRollBack, quita todas las marcas de la tabla ocupantes.
-    // 21/01/10 IFF Anadida funcion focuDoc, modifica los nºs de documento eliminando los valores invalidos, puntos, guiones, blancos.
-    // 21/01/10 IFF Anadida funcion fDocRollBack, restaura los cambios realizados en focuDoc
-    // 02/03/17 IFF Anadido control para el numero de cuenta de las tasas de IET en la funcion fIET
-    // 19/07/21 IFF Anadida funcion cambio de paises de 2 a 3 digitos.
 
     Permissions = TableData 17 = rimd,
                   TableData 21 = rimd,

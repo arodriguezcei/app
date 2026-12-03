@@ -618,21 +618,6 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Unidades de Recuentos - Field Unidad Medida 4 - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Codeunit 2110991353 - NamedType 949234894" size-unit="char" translate="yes" xml:space="preserve">
-          <source>El parametro de Front office Edad minima DNI no esta parametrizado</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit IFF Funciones Varias - NamedType TextErrorEdadDNI</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2110991353 - NamedType 1242312970" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No esta permitido el envio de Ficha Policia parcial en el hotel %1</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit IFF Funciones Varias - NamedType TextErrorPermitirFPolicia</note>
-        </trans-unit>
-        <trans-unit id="Codeunit 2110991353 - NamedType 1942481984" size-unit="char" translate="yes" xml:space="preserve">
-          <source>El hotel %1 no esta parametrizado en Front office</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit IFF Funciones Varias - NamedType TextErrorPFo</note>
-        </trans-unit>
         <trans-unit id="Codeunit 1698370939 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
           <source>Exportando datos BiOnTrend...\\Fichero: #1################\\Registro: #2######## de #3########</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -648,20 +633,20 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB BiOnTrend Export - NamedType Text002</note>
         </trans-unit>
-        <trans-unit id="Codeunit 684760930 - Method 1611708610 - NamedType 699935176" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No se pueden registrar facturas con más de 6 días de antigüedad</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method OnBeforePostPurchaseDoc_C90 - NamedType err001</note>
+        <trans-unit id="Codeunit 684760930 - Method 2352511801 - NamedType 123756383" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No se puede registrar el documento de compra %1 %2 porque la %3 (%4) es posterior a la %5 (%6). Corrija las fechas antes de registrar.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Document Type, %2 = Document No., %3 = Document Date caption, %4 = Document Date, %5 = Posting Date caption, %6 = Posting Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method ComprobarFechas - NamedType FechaEmisionPosteriorErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 684760930 - Method 1611708610 - NamedType 1337631793" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No se pueden registrar facturas con fecha posterior a la emisión de las mismas.</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method OnBeforePostPurchaseDoc_C90 - NamedType err002</note>
+        <trans-unit id="Codeunit 684760930 - Method 2352511801 - NamedType 2345242090" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No se puede registrar el documento de compra %1 %2 porque la %3 (%4) es posterior a hoy (%5). Corrija la fecha antes de registrar.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Document Type, %2 = Document No., %3 = Posting Date caption, %4 = Posting Date, %5 = Today</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method ComprobarFechas - NamedType FechaRegistroFuturaErr</note>
         </trans-unit>
-        <trans-unit id="Codeunit 684760930 - Method 1611708610 - NamedType 1975328410" size-unit="char" translate="yes" xml:space="preserve">
-          <source>No se pueden registrar facturas con fecha posterior a la fecha de hoy</source>
-          <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method OnBeforePostPurchaseDoc_C90 - NamedType err003</note>
+        <trans-unit id="Codeunit 684760930 - Method 2427898036 - NamedType 3070735988" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No se puede registrar el documento de compra %1 %2 con %3 %4 porque el recuento %5 del almacén %6 con fecha %7 ya está cerrado. Regístrelo con una fecha posterior.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Document Type, %2 = Document No., %3 = Posting Date caption, %4 = Posting Date, %5 = Count No., %6 = Location Code, %7 = Count Date</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method ComprobarRecuentoCerrado - NamedType RecuentoCerradoErr</note>
         </trans-unit>
         <trans-unit id="Codeunit 684760930 - Method 237722934 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Pago factura %1</source>
@@ -672,6 +657,21 @@
           <source>Efecto %1/%2 %3</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones - Method OnSplitPurchInvOnCreateBillsOnBeforePostGenJnlLine_C7000005 - NamedType Text7000100</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3198573564 - NamedType 949234894" size-unit="char" translate="yes" xml:space="preserve">
+          <source>El parametro de Front office Edad minima DNI no esta parametrizado</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones Varias - NamedType TextErrorEdadDNI</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3198573564 - NamedType 1242312970" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No esta permitido el envio de Ficha Policia parcial en el hotel %1</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones Varias - NamedType TextErrorPermitirFPolicia</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3198573564 - NamedType 1942481984" size-unit="char" translate="yes" xml:space="preserve">
+          <source>El hotel %1 no esta parametrizado en Front office</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit THB Funciones Varias - NamedType TextErrorPFo</note>
         </trans-unit>
         <trans-unit id="Page 3370785259 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
           <source>TOTAL</source>
